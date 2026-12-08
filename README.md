@@ -32,6 +32,5 @@ The **Rod Of The Tomb** turns a normal fishing rod into a weapon of destruction.
 
 ## Credits
 
-Created by Vamp+ClaudeCode Fable5
+Created by Vamp+ Claude Fable5
 
-Have fun, and don't blame me if your world gets destroyed.
