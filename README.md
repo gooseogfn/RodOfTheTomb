@@ -1,36 +1,58 @@
-# Rod Of The Tomb
+# Rod of the Tomb
 
-A fishing rod with a pretty dangerous secret.
+A powerful Minecraft Fabric mod featuring a mysterious fishing rod with devastating supernatural abilities.
 
-The **Rod Of The Tomb** turns a normal fishing rod into a weapon of destruction. Cast it like you normally would, but when you reel it back in, prepare for a massive explosion.
+**Created by Vamp**
+
+![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11-green?style=flat-square)
+![Mod Loader](https://img.shields.io/badge/Loader-Fabric-orange?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.0.0-purple?style=flat-square)
+
+---
+
+## Overview
+
+The Rod of the Tomb turns an ordinary fishing rod into something far more dangerous.
+
+Reel in your fishing hook to unleash a powerful impact at the block you're looking at, complete with massive explosions, destructive effects, and supernatural visuals.
+
+Designed for chaotic Minecraft gameplay and multiplayer fun.
 
 ## Features
 
-- Custom Rod Of The Tomb item
-- Massive TNT-style explosion on reel-in
-- Custom explosion sounds
-- Large smoke and fire particle effects
-- Powerful upward launch
-- Custom item name
-- `/rod` command to get the item
+- **Rod of the Tomb** — A custom fishing rod with a unique ability.
+- **Massive Explosions** — Powerful terrain-damaging explosions.
+- **Totem Effects** — Dramatic supernatural particle effects.
+- **Custom Visuals** — Soul flames, portals, sparks, smoke, and more.
+- **One-Use Design** — The rod breaks after activating its ability.
+- **Tomb's Arsenal** — A purple shulker box containing 27 Rods of the Tomb.
 
-## How to Use
+## Commands
 
-1. Launch Minecraft with Fabric.
-2. Join a world with the mod installed.
-3. Run `/rod` in chat.
-4. Equip the Rod Of The Tomb.
-5. Cast your rod and reel it back in.
+| Command | Description |
+|---|---|
+| `/rod` | Gives you the Rod of the Tomb |
+| `/rodshulker` | Gives you a shulker box containing 27 rods |
 
-**Be careful where you use it.**
+## Requirements
 
-## Compatibility
+- Minecraft **1.21.11**
+- Fabric Loader
+- Fabric API
 
-- Minecraft: 1.21.11
-- Mod Loader: Fabric
-- Java: 21
+## Installation
 
-## Credits
+1. Install Fabric Loader for Minecraft 1.21.11.
+2. Install Fabric API.
+3. Download the latest `.jar` from the repository.
+4. Place the `.jar` inside your Minecraft `mods` folder.
+5. Launch the game.
 
-Created by Vamp+ Claude Fable5
+## Development Credits
 
+- **Vamp** — Creator and project developer.
+- **Claude Code** — Used as a development assistant for debugging, code assistance, and troubleshooting.
+
+---
+
+**Made by Vamp.**
